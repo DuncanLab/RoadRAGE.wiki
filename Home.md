@@ -2,4 +2,4 @@ Welcome to the RoadRAGE wiki!
 
 # Contents
 
-### Misc Info
+### [Misc Info](https://github.com/DuncanLab/RoadRAGE/wiki/Misc-Info)
