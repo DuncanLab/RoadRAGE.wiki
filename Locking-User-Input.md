@@ -1,5 +1,3 @@
-# Locking user input
-
 These changes provide two ways to lock the user input:
 
 First, the user input can be locked on a trial basis by adding the `LockByTime` attribute to the json config with the number of milliseconds after which the input should be locked. If the attribute is not set, the user input will remain unlocked.
